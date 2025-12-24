@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tilt Racer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="game">
+  <div class="road"></div>
+
+  <div class="hud">
+    <span>Score: <b id="score">0</b></span>
+    <span>Level: <b id="level">1</b></span>
+  </div>
+
+  <div id="player"></div>
+
+  <div id="overlay" class="overlay">
+    <h1>Tilt Racer</h1>
+    <p>Tilt phone or use arrow keys</p>
+    <button onclick="startGame()">Start</button>
+    <button onclick="enableGyro()">Enable Motion</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
